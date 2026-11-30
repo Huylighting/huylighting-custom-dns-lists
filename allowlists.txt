@@ -57,6 +57,7 @@
 @@||avolites.com^
 @@||capture.se^
 @@||syncronorm.com^
+@@||ledmapper.pro^
 
 ! Software and utility websites
 @@||massgrave.dev^
