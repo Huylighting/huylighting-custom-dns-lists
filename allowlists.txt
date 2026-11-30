@@ -66,3 +66,10 @@
 
 ! VirtualBox - Virtualization software
 @@||virtualbox.org^
+
+! File hosting and sharing
+@@||zerofs.link^
+@@||buzzheavier.com^
+
+! Genius - Music lyrics and annotations
+@@||genius.com^
