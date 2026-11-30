@@ -52,3 +52,14 @@
 @@||facebook.net^
 @@||tiktokcdn.com^
 @@||firebaseinstallations.googleapis.com^
+
+! Stage lighting / visualizer software
+@@||avolites.com^
+@@||capture.se^
+@@||syncronorm.com^
+
+! Software and utility websites
+@@||massgrave.dev^
+@@||download.com.vn^
+@@||virustotal.com^
+@@||wordwall.net^
