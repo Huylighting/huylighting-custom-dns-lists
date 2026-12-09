@@ -76,3 +76,5 @@
 
 ! Genius - Music lyrics and annotations
 @@||genius.com^
+! Playit.gg - Game server tunneling
+@@||playit.gg^
