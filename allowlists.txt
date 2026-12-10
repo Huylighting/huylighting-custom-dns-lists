@@ -71,6 +71,7 @@
 @@||virtualbox.org^
 
 ! File hosting and sharing
+@@||jars.arcadiatech.org^
 @@||zerofs.link^
 @@||buzzheavier.com^
 
