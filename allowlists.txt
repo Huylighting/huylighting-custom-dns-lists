@@ -71,6 +71,7 @@
 @@||virtualbox.org^
 
 ! File hosting and sharing
+! Crafty Controller - Big Bucket Minecraft JAR repository
 @@||jars.arcadiatech.org^
 @@||zerofs.link^
 @@||buzzheavier.com^
