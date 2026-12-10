@@ -80,3 +80,6 @@
 @@||genius.com^
 ! Playit.gg - Game server tunneling
 @@||playit.gg^
+
+! CNVMP3 - YouTube to MP3/MP4 converter
+@@||cnvmp3.com^
